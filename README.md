@@ -48,17 +48,21 @@ The project includes four interactive Excel dashboard pages:
 3. **Customer Risk Analysis:** Credit scores, employment, missed payments, and previous defaults.
 4. **Financial Analysis:** Loan amounts, interest rates, DTI, EMI, and savings.
 
-# 1. Landing Page
-![Landing Page](screenshots/landing_page.png)
 
-# 2. Executive Dashboard
-![Executive Dashboard](screenshots/executive_dashboard.png)
+## 📊 Dashboard Preview
 
-# 3. Customer Risk Analysis
-![Customer Risk Analysis](screenshots/customer_risk_analysis.png)
+### 1. Landing Page
+![Landing Page](./Landing%20Page.png)
 
-# 4. Financial Analysis
-![Financial Analysis](screenshots/financial_analysis.png)
+### 2. Executive Dashboard
+![Executive Dashboard](./Eexcutive%20Dashboard.png)
+
+### 3. Customer Risk Analysis
+![Customer Risk Analysis](./Customer%20Risk%20Analysis.png)
+
+### 4. Financial Analysis
+![Financial Analysis](./Financial%20Analysis.png)
+
 
 ### Key Performance Indicators
 
